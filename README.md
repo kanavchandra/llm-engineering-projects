@@ -5,7 +5,7 @@ A collection of hands-on AI and LLM engineering projects built with the OpenAI A
 Projects
 
 
-1. Automated Company Brochure Generator (day5-brochure-generator/)
+1. Automated Company Brochure Generator (company-brochure-generator/)
 
 An end-to-end LLM pipeline that takes a company name and primary URL, scrapes the website, identifies key subpages using structured JSON outputs, and streams a tailored Markdown brochure for prospective clients, investors, and recruits.
 
@@ -31,4 +31,4 @@ Create a .env file in the project directory and add your OpenAI key:env
 OPENAI_API_KEY=your_api_key_here
 Use code with caution.
 3. Run the notebook:
-Open day5-brochure-generator/company_brochure_generator.ipynb in Jupyter or Cursor and execute the cells.
+Open company-brochure-generator/company_brochure_generator.ipynb in Jupyter or Cursor and execute the cells.
